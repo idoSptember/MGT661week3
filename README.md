@@ -1,0 +1,1 @@
+Used random forest as my model to train it to find the impact of different variables on breast cancer detection. Unsure if it was only me, but I found the discussion a bit confusing, I wasn't sure if I was just supposed to train a skl model on one of the classification data sets or I was meant to train a model for the business problem from Part 1.
